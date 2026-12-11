@@ -1,0 +1,7 @@
+streamlit>=1.50
+anthropic>=0.40
+trafilatura>=2.0
+pandas
+joblib
+# Misma versión con la que se entrenó el modelo en Colab
+scikit-learn==1.6.1
